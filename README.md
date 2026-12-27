@@ -2,6 +2,10 @@
 
 I build practical, evidence-first tools and reusable AI workflows for small businesses, communities and creators. My approach separates **Skill, Context, Memory and Durability** so work can be tested, reviewed, maintained and recovered.
 
+## 2026: A Year of Building
+
+[Watch the full Crosswind Creative Studio year-in-review on YouTube (4:39)](https://www.youtube.com/watch?v=xB0r0qutWCI) — an animated walkthrough, narrated by me, of practical AI projects, community tools and ideas for 2027.
+
 ## AI Builder Lab
 
 A hands-on learning community for small-business owners and builders. Start with one real task, build a useful AI workflow, test it with fictional data, understand its tools and permissions, and save a handoff so you can return to the work.
