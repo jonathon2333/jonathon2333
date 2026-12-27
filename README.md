@@ -18,6 +18,7 @@ A hands-on learning community for small-business owners and builders. Start with
 
 - [AI Builder Lab on Skool](https://www.skool.com/ai-builder-lab-5895/about) — community and practical learning.
 - [AI Builder Lab at Crosswind Creative](https://crosswindcreative.studio/#ai-builder-lab) — overview and how to connect.
+- [AI Builder Lab Starter Skills](https://github.com/jonathon2333/ai-builder-lab-starter-skills) — three guided practice skills: First AI Project, Workflow QA and Durable Project Handoffs, with fictional exercises and a local test runner.
 
 ## Media Production & QA
 
