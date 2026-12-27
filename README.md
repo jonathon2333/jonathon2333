@@ -6,6 +6,12 @@ I build practical, evidence-first tools and reusable AI workflows for small busi
 
 [Watch the full Crosswind Creative Studio year-in-review on YouTube (4:39)](https://www.youtube.com/watch?v=xB0r0qutWCI) — an animated walkthrough, narrated by me, of practical AI projects, community tools and ideas for 2027.
 
+## Explore the work
+
+- [Case studies: problem, solution and verified outcome](CASE-STUDIES.md) — actual operational and media examples, plus clearly identified engineering fixture tests.
+- [START HERE: beginner-friendly demos](START-HERE.md) — pick a tool, run a small example and inspect the evidence.
+- [Common operating standard](OPERATING-STANDARD.md) — documentation, testing, connected components, approval gates and recovery.
+
 ## AI Builder Lab
 
 A hands-on learning community for small-business owners and builders. Start with one real task, build a useful AI workflow, test it with fictional data, understand its tools and permissions, and save a handoff so you can return to the work.
