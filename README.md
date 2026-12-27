@@ -1,16 +1,44 @@
-## Hi there 👋
+# Jonathan Leonard — AI Workflow & Software Portfolio
 
-<!--
-**jonathon2333/jonathon2333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical, evidence-first tools and reusable AI workflows for small businesses, communities and creators. My approach separates **Skill, Context, Memory and Durability** so work can be tested, reviewed, maintained and recovered.
 
-Here are some ideas to get you started:
+## Media Production & QA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Repository | What it does |
+| --- | --- |
+| [Content Repurposing Tool](https://github.com/jonathon2333/content-repurposing-tool) | Turns an approved source into channel-specific drafts and local video exports, with explicit review gates. |
+| [ICM Video QA](https://github.com/jonathon2333/icm-video-qa) | Video and editing QA with 200 controls, 1,000 synthetic decision cases, local media checks and real-media pilot evidence. |
+
+## Workflow Durability
+
+| Repository | What it does |
+| --- | --- |
+| [ICM Project Tracker](https://github.com/jonathon2333/icm-project-tracker) | Local Python/SQLite reference for evidence-backed project records, human version approvals, durable handoffs and verified recovery. |
+
+## Security & Business Operations
+
+| Repository | What it does |
+| --- | --- |
+| [Security Review Skill](https://github.com/jonathon2333/security-review-skill) | Evidence triage and review for authorized systems, with selected NIST control references and human review gates; not a compliance certification. |
+| [Tax Prep 2026](https://github.com/jonathon2333/tax-prep-2026) | Synthetic demonstration of structured 2025 federal tax intake, reconciliation and review; not filing software or tax advice. |
+
+## Workforce & Community
+
+| Repository | What it does |
+| --- | --- |
+| [Job Search Engine](https://github.com/jonathon2333/job-search-engine) | Assistant skill for verified job discovery, truthful applications, user-authorized submissions and duplicate prevention. |
+| [Community Jobs Board](https://github.com/jonathon2333/community-jobs-board) | Configurable, owner-operated starter for local and industry job boards, with an offline fictional demo. |
+
+## Creative Tools
+
+| Repository | What it does |
+| --- | --- |
+| [Mystery Grid Puzzle Builder](https://github.com/jonathon2333/mystery-grid-puzzle-skill) | Authoring skill and local verifier for original placement puzzles, including solution and deduction checks. |
+
+## Planned
+
+- [Business in a Box](https://github.com/jonathon2333/Business-in-a-box) — repository reserved; no implementation published yet.
+
+## How to explore
+
+Start with a repository's README, connection requirements, tests and documented limitations. Demonstrations, synthetic evaluations and real-world evidence are distinguished in the individual projects. Public reference tools are not claims of production deployment, compliance or guaranteed results.
