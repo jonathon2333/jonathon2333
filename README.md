@@ -47,10 +47,14 @@ A hands-on learning community for small-business owners and builders. Start with
 | [Job Search Engine](https://github.com/jonathon2333/job-search-engine) | Assistant skill for verified job discovery, truthful applications, user-authorized submissions and duplicate prevention. |
 | [Community Jobs Board](https://github.com/jonathon2333/community-jobs-board) | Configurable, owner-operated starter for local and industry job boards, with an offline fictional demo. |
 
-## Creative Tools
+## Fun Projects
 
-| Repository | What it does |
+Playful experiments and free creative tools. [Browse the Fun Projects folder](fun-projects/README.md).
+
+| Project | What it does |
 | --- | --- |
+| [Crosswind ASMR Studio](https://github.com/jonathon2333/crosswind-asmr-studio) · [Try it](https://crosswindcreative.studio/asmr/) | Free browser soundboard with 16 original sound effects, presets, and live mixing controls; no login. |
+| [Crosswind Arcade](https://crosswindcreative.studio/arcade/) | Free browser-game prototypes and original experiments; play the currently public versions. |
 | [Mystery Grid Puzzle Builder](https://github.com/jonathon2333/mystery-grid-puzzle-skill) | Authoring skill and local verifier for original placement puzzles, including solution and deduction checks. |
 
 ## Planned
