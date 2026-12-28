@@ -1,5 +1,7 @@
 # START HERE — try the portfolio tools
 
+**New to GitHub or ChatGPT?** [Start with this no-code, plan-aware setup guide](USE-WITH-CHATGPT.md). Follow the ordinary-chat exercise before connecting apps, installing skills, paying for access or running code.
+
 Choose one small demonstration. Each link is pinned to the reviewed repository commit, so the instructions and evidence stay together. Open the repository README and connected-components guide first. Work in a fresh local folder with fictional inputs; do not connect a real account just to run a demo.
 
 | Tool | Beginner-friendly exercise | Expected result and evidence |

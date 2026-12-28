@@ -1,6 +1,26 @@
-# Jonathan Leonard — AI Workflow & Software Portfolio
+# Jonathan Leonard | Customer Implementation & Applied AI
 
-I build practical, evidence-first tools and reusable AI workflows for small businesses, communities and creators. My approach separates **Skill, Context, Memory and Durability** so work can be tested, reviewed, maintained and recovered.
+I turn complex technology into practical, repeatable workflows that people can actually use. My background combines small-business IT delivery, technical project coordination, customer training, quality assurance, and community-focused software.
+
+## Selected work
+
+| Project | Problem solved | Evidence to explore |
+| --- | --- | --- |
+| **Eburg Jobs** | Make local job openings easier to find and verify, without sending people to stale or duplicate applications. | [Live community board](https://www.eburgjobs.com/) · [Case study](CASE-STUDIES.md#1-eburg-jobs--make-local-opportunities-easier-to-find) · [Portable jobs-board starter](https://github.com/jonathon2333/community-jobs-board) |
+| **Video QA** | Catch media defects and make editing decisions traceable, testable, and reviewable. | [Video QA repository](https://github.com/jonathon2333/icm-video-qa) · [Actual film case study](CASE-STUDIES.md#2-crosswind-creative--deliver-a-clearer-narrated-film) · [Reproducible beginner demos](START-HERE.md) |
+| **Project Tracker** | Keep decisions, handoffs, and approved versions recoverable through interrupted work. | [Project Tracker repository](https://github.com/jonathon2333/icm-project-tracker) · [Recovery case study](CASE-STUDIES.md#3-icm-project-tracker--durable-handoffs-and-safe-recovery) · [Common operating standard](OPERATING-STANDARD.md) |
+
+## How I work
+
+- **Customer implementation:** understand the problem, coordinate delivery, and teach people how to use the solution.
+- **Applied AI:** separate the instructions, context, memory, and durable evidence so workflows are understandable and repeatable.
+- **Quality & reliability:** test expected and observed results, retain evidence and recovery paths, and require human approval before an approved version changes.
+
+[Explore my case studies](CASE-STUDIES.md) · [Try a tool or demo](START-HERE.md) · [Crosswind Creative Studio](https://crosswindcreative.studio/) · [3 Sky Solutions](https://3skysolutions.com/)
+
+## What do I need to use these tools?
+
+Start with ordinary ChatGPT (including Plus) and the fictional beginner exercise, no GitHub connection required. Native reusable skill installation depends on account and workspace settings; local code and media tools may need extra software. [Read the step-by-step setup guide](USE-WITH-CHATGPT.md), including the copy-and-paste route, optional skill installation, connecting your own GitHub account and required components.
 
 ## 2026: A Year of Building
 
